@@ -1,3 +1,5 @@
+# qMRFlow 
+
 ## One-process one-container mapping 
 
 Making the most out of a data-driven pipeline engine in terms of modularity is possible using a consistent data standard across similar workflows and abstracting the processes from software selection. qMRFlow achieves the former by adopting Brain Imaging Data Structure [(BIDS)](https://bids.neuroimaging.io/) [for quantitative MRI](https://github.com/bids-standard/bep001). The latter is achieved by incorporating neuroimaging software to constituent processes of the pipeline through Docker containers. Nextflow's ability to orchestrate multiple containers opens up the way for easily changing software responsible for executing the tasks (e.g. use an ANTs or an Elastix container for the `Alignment` process).
