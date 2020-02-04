@@ -29,4 +29,24 @@ Built images are pushed to [DockerHub `qMRLab` organization ](https://hub.docker
 
 - WIP for MCR-CLI Docker images through [`qMRWrappers`](https://github.com/qMRLab/qMRWrappers). It will make use of self-hosted Azure pipelines. 
 
+## Project structure 
+
+## Naming convention for `channels` and `processes`
+
+## Naming convention for arguments in `config` and for `binding` 
+
+## Template for `USAGE` 
+
+## Handling optional `processes` 
+
+## Using `qMRWrappers` 
+
+- `latest`
+- `debug` 
+- `vx.y.z` 
+
+## Custom convention vs BIDS
+
+
+
  
