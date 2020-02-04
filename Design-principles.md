@@ -16,5 +16,5 @@ For the remaining processes, Dockerfiles and respective images will be hosted by
 |   |   ├── build.sh 
 ```
 
-Built images are pushed to [DockerHub](https://hub.docker.com/u/qmrlab) under `qMRLab` organization (`qmrlab/$image_name:$version).
+Built images are pushed to [DockerHub `qMRLab` organization ](https://hub.docker.com/u/qmrlab) (`qmrlab/$image_name:$version)`.
  
